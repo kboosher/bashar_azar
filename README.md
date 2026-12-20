@@ -32,7 +32,7 @@ bundle method, with convergence plots and a comparison of the algorithms on
 the same test problems.
 
 ### Reaction-diffusion simulation (FitzHugh-Nagumo)
-Finite element simulation of a FitzHugh-Nagumo reaction-diffusion system
+Finite difference simulation of a FitzHugh-Nagumo reaction-diffusion system
 that produces a rotating spiral wave.
 
 ### Finite element method with NGSolve
