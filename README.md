@@ -46,8 +46,8 @@ Python, NumPy, SciPy, Matplotlib, NGSolve, CVXOPT, Jupyter
 ## Running the notebooks
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/REPO_NAME.git
-cd REPO_NAME
+git clone https://github.com/kboosher/bashar_azar.git
+cd bashar_azar
 pip install -r requirements.txt
 jupyter notebook
 ```
